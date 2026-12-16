@@ -1,0 +1,12 @@
+# project_ekv is installed separately; see README.md
+numpy>=1.22
+scipy>=1.10
+matplotlib>=3.7
+schemdraw>=0.18
+jupyterlab
+ipykernel
+ipywidgets          # optional: one interactive explorer in Module 3
+# needed only to rebuild the notebooks with build.py
+nbformat
+nbclient
+nbconvert
